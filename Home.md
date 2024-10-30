@@ -13,4 +13,4 @@
 - [프로젝트 구조](Project-Structure)
 - [컴포넌트 가이드](Component-Guide)
 - [스타일 가이드](Style-Guide)
-- [API 가이드](API-Guide)
+- [API 가이드](https://github.com/si-cpu/Sports_Service_backend/wiki) 는 백엔드 레포지토리를 참고하세요
